@@ -1,0 +1,52 @@
+total 80
+drwxr-x--- 10 tewat tewat  4096 Dec  1 15:00 .
+drwxr-xr-x  3 root  root   4096 Oct 21 15:38 ..
+-rw-------  1 tewat tewat 18500 Nov 29 15:25 .bash_history
+-rw-r--r--  1 tewat tewat   220 Oct 21 15:38 .bash_logout
+-rw-r--r--  1 tewat tewat  3771 Oct 21 15:38 .bashrc
+drwxr-x---  4 tewat tewat  4096 Oct 21 15:38 .cache
+drwxr-x---  5 tewat tewat  4096 Nov 27 14:49 .config
+-rw-r--r--  1 tewat tewat   245 Nov 27 14:49 .gitconfig
+drwxr-xr-x  2 tewat tewat  4096 Oct 21 15:38 .landscape
+drwx------  3 tewat tewat  4096 Nov 28 17:00 .local
+-rw-r--r--  1 tewat tewat     0 Dec  1 04:01 .motd_shown
+-rw-r--r--  1 tewat tewat   807 Oct 21 15:38 .profile
+drwxr-xr-x  8 tewat tewat  4096 Dec  1 15:11 DeveloperPortfolio
+drwxr-xr-x  6 tewat tewat  4096 Nov 27 14:29 cse103-lab-LAB3
+drwxr-xr-x  3 tewat tewat  4096 Oct 21 17:31 cse103_lab
+drwxr-xr-x  3 tewat tewat  4096 Nov 29 14:21 developer-portfolio
+-r--r--r--  1 tewat tewat     0 Oct 21 16:32 perm_test.sh
+-rwxr-xr-x  1 tewat tewat   182 Nov 29 15:06 script6_sysreport.sh
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24600 15504 ?        Ss   14:56   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  14:56   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   14:56   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  14:56   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.2  50648 19892 ?        S<s  14:56   0:00 /usr/lib/systemd/systemd-journald
+systemd+      82  0.0  0.1  22416 14460 ?        Ss   14:56   0:00 /usr/lib/systemd/systemd-resolved
+root          89  0.0  0.1  34824 12096 ?        Ss   14:56   0:00 /usr/lib/systemd/systemd-udevd
+root         125  0.0  0.0   2888  1948 ?        Ss   14:56   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         131  0.0  0.0   4472  3104 ?        Ss   14:56   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  120G  357G  26% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  536K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             476G  120G  357G  26% /mnt/c
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           776M   12K  776M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       504Mi       7.0Gi       4.1Mi       279Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
