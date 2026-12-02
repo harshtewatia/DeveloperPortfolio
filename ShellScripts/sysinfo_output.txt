@@ -1,0 +1,15 @@
+===== SYSTEM INFORMATION REPORT =====
+Name: Harsh Tewatia
+Roll Number: 2601730347
+Date: Wed Dec  2 16:13:22 UTC 2026
+----- CPU Information -----
+Model name:                              13th Gen Intel(R) Core(TM) i5-13420H
+CPU Cores: 6
+Logical CPUs: 12
+----- Memory Information -----
+Total RAM: 7.6Gi Used RAM: 509Mi
+----- Top 3 CPU Processes -----
+   3318 head             0.0
+   3317 sort             0.0
+   3316 ps               0.0
+Report generated successfully.
